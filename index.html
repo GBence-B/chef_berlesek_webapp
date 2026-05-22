@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Séf Bérlési Rendszer – Gourmet Moments" />
+  <title>Séf Bérlési Rendszer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Ugrás a tartalomra</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Fő navigáció">
+      <div class="nav-inner">
+        <a class="brand" href="#">
+          <span class="brand-mark" aria-hidden="true">GM</span>
+          <span class="brand-text">Gourmet Moments</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Menü megnyitása"
+          aria-controls="nav-drawer"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="burger" aria-hidden="true"></span>
+        </button>
+
+          <div class="nav-links" id="nav-drawer" data-nav-drawer>
+          <a class="nav-link" href="#rolunk" data-close-nav>Rólunk</a>
+          <a class="nav-link" href="#sefeink" data-close-nav>S é f e i n k</a>
+          <a class="nav-link" href="#szolgaltatasok" data-close-nav>Szolgáltatások</a>
+          <a class="nav-link nav-cta" href="#kapcsolat" data-close-nav>Kapcsolat</a>
+
+
+          <form class="nav-search" role="search" aria-label="Keresés">
+            <input
+              class="search-input"
+              type="search"
+              name="q"
+              placeholder="Keresés..."
+              aria-label="Keresés"
+            />
+            <button class="search-button" type="submit" aria-label="Keresés">
+              <span aria-hidden="true">🔎</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">A séf most házhoz megy!</h1>
+          <p class="hero-subtitle">
+            Mind ismerjük a nagy ünnepi összejöveteleket, vagy épp üzleti ebédek körül kialakult
+            őrületet: amikor akár több napot is eltöltünk a bevásárlással, főzéssel, tálalással és a
+            rendrakással. A házigazdának végül pont arra nincs ideje és energiája, ami miatt az egészet
+            csinálja: a meghívottakra.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#rolunk">Tudj meg többet</a>
+            <a class="btn btn-ghost" href="#szolgaltatasok">Ajánlatok</a>
+          </div>
+        </div>
+
+        <div class="hero-card" role="note" aria-label="Gyors információ">
+          <div class="hero-card-badge">Gourmet Moments</div>
+          <h2 class="hero-card-title">Privát séf az Ön otthonában</h2>
+          <ul class="hero-list">
+            <li>Szolgáltatás: ünnepi vacsorák</li>
+            <li>Csapat: gondosan válogatott, képzett séfek</li>
+            <li>Fókusz: személyre szabott menük</li>
+          </ul>
+          <p class="hero-card-text">
+            Nálunk a séf házhoz megy – csak élveznie kell a tökéletesen megkomponált fogásokat.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rolunk" class="section">
+      <div class="container">
+        <h2 class="section-title">Rólunk</h2>
+        <div class="section-lead">
+          <h3 class="section-heading">Gourmet Moments – Privát séfek az Ön otthonában</h3>
+          <p>
+            A Gourmet Moments elhozza Önnek az éttermi élményt az otthona kényelmébe. Legyen szó
+            ünnepi vacsoráról, családi összejövetelről, céges rendezvényről vagy romantikus estéről,
+            nálunk a séf házhoz megy! Így Önnek nem kell több órát töltenie bevásárlással, főzéssel és
+            előkészületekkel – csak élveznie kell a tökéletesen megkomponált fogásokat és a társaságot.
+            Csapatunk gondosan válogatott, magasan képzett séfekből áll, akik a világ különböző konyháinak
+            legjavát hozzák el Önnek. Személyre szabott menük, friss alapanyagok, professzionális
+            tálalás – mindezt az Ön igényei szerint.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sefeink" class="section">
+      <div class="container">
+        <h2 class="section-title">S é f e k</h2>
+        <div class="section-split">
+          <div class="split-content">
+            <h3 class="section-heading">A világ ízei, egyenesen az Ön asztalára</h3>
+            <p>
+              Séfjeink nemcsak kiváló szakemberek, hanem igazi művészek is a konyhában. Olasz, francia,
+              ázsiai, mexikói, mediterrán vagy vegetáriánus fogások – nálunk minden vendég megtalálja a
+              kedvére valót. Minden privát séf több éves tapasztalattal, nemzetközi referenciákkal és
+              szenvedéllyel végzi munkáját, hogy felejthetetlen gasztronómiai élményt nyújtson Önnek és
+              vendégeinek. Legyen szó egy elegáns vacsoráról, egy kötetlen grillpartiról vagy egy exkluzív
+              kóstolóról, séfjeink minden alkalomra tökéletes megoldást kínálnának.
+            </p>
+          </div>
+
+          <div class="split-media" aria-label="Kiemelt szolgáltatások képei">
+            <div class="media-card">
+              <img src="voucher.jpg" alt="Voucher" width="720" height="480" loading="lazy" />
+              <div class="media-card-text">
+                <h4>Voucher élmény</h4>
+                <p>Ajándékozzon gasztronómiai pillanatokat.</p>
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="grazing.jpg" alt="Grazing" width="720" height="480" loading="lazy" />
+              <div class="media-card-text">
+                <h4>Grazing tálak</h4>
+                <p>Hosszabb vendégidő, látványos kínálat.</p>
+              </div>
+            </div>
+            <div class="media-card">
+              <img src="catering.jpg" alt="Catering" width="720" height="480" loading="lazy" />
+              <div class="media-card-text">
+                <h4>Catering házhoz</h4>
+                <p>Professzionális tálalás otthonra szabva.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="szolgaltatasok" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Szolgáltatások</h2>
+        <div class="services">
+          <article class="service">
+            <div class="service-icon" aria-hidden="true">🥗</div>
+            <h3 class="service-title">Személyre szabott menük</h3>
+            <p class="service-text">Friss alapanyagok, ízléshez igazított fogások, profi tálalás.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true">🍷</div>
+            <h3 class="service-title">Privát séf élmény</h3>
+            <p class="service-text">A konyha munkáját mi visszük el az Ön otthonába.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true">✨</div>
+            <h3 class="service-title">Ünnepi alkalmakra</h3>
+            <p class="service-text">Legyen szó családi eseményről vagy romantikus estéről.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kapcsolat" class="footer-cta">
+      <div class="container footer-cta-grid">
+        <div>
+          <h2 class="footer-cta-title">Készen áll az első fogásokra?</h2>
+          <p class="footer-cta-text">Írjon nekünk, és közösen megtervezzük a következő élményt.</p>
+        </div>
+        <div class="footer-cta-actions">
+          <a class="btn btn-primary" href="#">Ajánlatkérés</a>
+          <a class="btn btn-ghost" href="#">Árak & csomagok</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p class="muted">© Gourmet Moments – Séf Bérlési Rendszer frontend nyitóoldal</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
